@@ -1,0 +1,10 @@
+{
+  Testcase_ID: 'DWS001_LoginScenario',
+  Email: 'Qicon@gmail.com',
+  Password: 'Next@123'
+}
+{
+  Testcase_ID: 'DWS003_LoginScenario',
+  Email: 'ANusha@gmail.com',
+  Password: 'Next@123'
+}

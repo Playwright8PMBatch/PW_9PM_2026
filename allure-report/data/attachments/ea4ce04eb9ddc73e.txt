@@ -1,0 +1,6 @@
+alert
+I am a JS Alert
+confirm
+I am a JS Confirm
+prompt
+I am a JS prompt
