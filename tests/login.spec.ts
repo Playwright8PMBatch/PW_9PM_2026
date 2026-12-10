@@ -68,3 +68,19 @@ test("Custom Fixtures info", async({page, loginPage})=>{
 
     await page.waitForTimeout(5000);
 });
+
+test("Retrive data from JSON", async({page})=>{
+        const login = new loginPage(page);
+
+        const data = JSONReader.readJSON<LoginData>(
+            'testdata/DWS.json'
+        );
+        console.log(data[0]);
+        console.log(data[2]);
+
+    await login.navigate();
+    await login.reload();
+    await login.EnterLoginDetails(data[0]);
+
+    await page.waitForTimeout(5000);
+});
