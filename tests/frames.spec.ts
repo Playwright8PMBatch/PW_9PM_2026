@@ -28,7 +28,7 @@ test("iframe locators", async({page})=>{
 
 });
 
-test.only("Nested Frames", async({page})=>{
+test("Nested Frames", async({page})=>{
     await page.goto('https://the-internet.herokuapp.com/nested_frames');
     // Top frames
     const topframe = page.frameLocator('[name="frame-top"]');

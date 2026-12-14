@@ -20,7 +20,7 @@ test("uploadfile setinput", async({page})=>{
     await page.locator('#file-submit').click();
 });
 
-test.only('download file', async({page})=>{
+test('download file', async({page})=>{
     await page.goto('https://the-internet.herokuapp.com/download');
 
     const [downloadfile] = await Promise.all([
