@@ -1,0 +1,3 @@
+the count of amazonlist items: 0
+the count is: 0
+[]

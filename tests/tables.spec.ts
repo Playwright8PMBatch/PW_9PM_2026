@@ -60,7 +60,7 @@ test.describe("native tables", ()=>{
         console.log(await thead.textContent());
     });
 
-    test.only("Enter Qty ", async({page}) =>{
+    test("Enter Qty ", async({page}) =>{
         const table = page.locator('.cart');
         const thead = table.locator('thead');
         const tbody = table.locator('tbody');
@@ -70,7 +70,7 @@ test.describe("native tables", ()=>{
         await rows.nth(1).locator('td').locator('.qty-input').fill('5');
     });
 
-  test.only("all checkboxes & Qty Enter & Capture the product name ", async({page}) =>{
+  test("all checkboxes & Qty Enter & Capture the product name ", async({page}) =>{
         const table = page.locator('.cart');
         const thead = table.locator('thead');
         const tbody = table.locator('tbody');

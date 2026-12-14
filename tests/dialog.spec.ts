@@ -48,7 +48,7 @@ test("Basic Authentication using context", async({browser})=>{
     await expect(page.getByText('Congratulations! You must have the proper credentials.')).toBeVisible();
 });
 
-test.only("Global http cred", async({page})=>{
+test("Global http cred", async({page})=>{
     console.log(process.env.AUTH_USER);
     console.log(process.env.AUTH_PASS);
     await page.goto('https://the-internet.herokuapp.com/basic_auth');
