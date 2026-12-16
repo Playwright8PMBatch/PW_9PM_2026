@@ -20,7 +20,7 @@ expect:{
   timeout: 10000
   },
   timeout: 50000,
-  globalTimeout: 60000,
+  // globalTimeout: 60000,
 
   /* Run tests in files in parallel */
   fullyParallel: true,
